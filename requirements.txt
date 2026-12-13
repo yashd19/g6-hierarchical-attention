@@ -1,0 +1,9 @@
+transformers==5.25.1
+torch>=2.2
+sentencepiece
+rouge-score
+openai>=1.40
+pandas
+numpy
+matplotlib
+huggingface_hub
